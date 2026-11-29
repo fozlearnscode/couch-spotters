@@ -1,34 +1,16 @@
 {
-  "updatedAt": "2026-11-29T14:59:14.907Z",
+  "updatedAt": "2026-11-29T16:14:48.387Z",
   "airportRotationStart": 7,
   "quotaExceeded": false,
   "lastSearchError": null,
   "liveResults": [
-    {
-      "videoId": "DX8ma5jXi70",
-      "title": "LIVE: London Heathrow Airport - The Sunday Show [November 29th]",
-      "channel": "BIG JET TV",
-      "thumb": "https://i.ytimg.com/vi/DX8ma5jXi70/mqdefault.jpg",
-      "matchedQuery": "plane spotting live stream",
-      "viewers": 2218,
-      "stillLive": true
-    },
-    {
-      "videoId": "9hxdNLJ8Bsw",
-      "title": "🔴LIVE - MANCHESTER AIRPORT uk.  A380 ,A350s ,B787s +more . Plane spotting + friendly chat",
-      "channel": "Blue Sky Live Aviation",
-      "thumb": "https://i.ytimg.com/vi/9hxdNLJ8Bsw/mqdefault.jpg",
-      "matchedQuery": "plane spotting live stream",
-      "viewers": 1218,
-      "stillLive": true
-    },
     {
       "videoId": "YHLxxg4LYvg",
       "title": "Heathrow Airport Live - Sunday 29th November 2026",
       "channel": "Flight Focus 365",
       "thumb": "https://i.ytimg.com/vi/YHLxxg4LYvg/mqdefault.jpg",
       "matchedQuery": "plane spotting live stream",
-      "viewers": 1063,
+      "viewers": 789,
       "stillLive": true
     },
     {
@@ -37,25 +19,7 @@
       "channel": "AirlineVideosLive+",
       "thumb": "https://i.ytimg.com/vi/n4I0d44oBEs/mqdefault.jpg",
       "matchedQuery": "plane spotting live stream",
-      "viewers": 554,
-      "stillLive": true
-    },
-    {
-      "videoId": "6MHNsg2KkCs",
-      "title": "RCAF CC330 at Toronto Pearson Airport! LIVE FROM YYZ",
-      "channel": "Temporary Window",
-      "thumb": "https://i.ytimg.com/vi/6MHNsg2KkCs/mqdefault.jpg",
-      "matchedQuery": "plane spotting live stream",
-      "viewers": 481,
-      "stillLive": true
-    },
-    {
-      "videoId": "4ta3j3JaDkI",
-      "title": "Flughafen Berlin 🇩🇪 LIVE | Sonntag Planespotting 29. November 2026 #livestream",
-      "channel": "Fluggesellschaft",
-      "thumb": "https://i.ytimg.com/vi/4ta3j3JaDkI/mqdefault.jpg",
-      "matchedQuery": "plane spotting live stream",
-      "viewers": 412,
+      "viewers": 632,
       "stillLive": true
     },
     {
@@ -64,25 +28,7 @@
       "channel": "BIG JET TV",
       "thumb": "https://i.ytimg.com/vi/uDBYuEV4zjI/mqdefault.jpg",
       "matchedQuery": "plane spotting live stream",
-      "viewers": 368,
-      "stillLive": true
-    },
-    {
-      "videoId": "KzsNnyN8D_Q",
-      "title": "🔴LIVE 24/7 LAX Airport Action Runways 25L &amp; 25R | LIVE Plane Spotting with ATC!",
-      "channel": "AirlineVideosLive+",
-      "thumb": "https://i.ytimg.com/vi/KzsNnyN8D_Q/mqdefault.jpg",
-      "matchedQuery": "plane spotting live stream",
-      "viewers": 345,
-      "stillLive": true
-    },
-    {
-      "videoId": "V7_orOtu-oo",
-      "title": "LAS Vegas Airport LIVE 24/7 with views of 26R &amp; 26L",
-      "channel": "Flightradar24",
-      "thumb": "https://i.ytimg.com/vi/V7_orOtu-oo/mqdefault.jpg",
-      "matchedQuery": "plane spotting live stream",
-      "viewers": 219,
+      "viewers": 547,
       "stillLive": true
     },
     {
@@ -91,16 +37,25 @@
       "channel": "Carolina Aviation",
       "thumb": "https://i.ytimg.com/vi/n0QFO3lR8ww/mqdefault.jpg",
       "matchedQuery": "plane spotting live stream",
-      "viewers": 212,
+      "viewers": 343,
       "stillLive": true
     },
     {
-      "videoId": "2IQmpCXbOmM",
-      "title": "Iconic SXM Airport LIVE 24/7 • Sint Maarten Maho Beach",
-      "channel": "Flightradar24",
-      "thumb": "https://i.ytimg.com/vi/2IQmpCXbOmM/mqdefault.jpg",
-      "matchedQuery": "DFW airport plane spotting live",
-      "viewers": 114,
+      "videoId": "KzsNnyN8D_Q",
+      "title": "🔴LIVE 24/7 LAX Airport Action Runways 25L &amp; 25R | LIVE Plane Spotting with ATC!",
+      "channel": "AirlineVideosLive+",
+      "thumb": "https://i.ytimg.com/vi/KzsNnyN8D_Q/mqdefault.jpg",
+      "matchedQuery": "plane spotting live stream",
+      "viewers": 328,
+      "stillLive": true
+    },
+    {
+      "videoId": "4ta3j3JaDkI",
+      "title": "Flughafen Berlin 🇩🇪 LIVE | Sonntag Planespotting 29. November 2026 #livestream",
+      "channel": "Fluggesellschaft",
+      "thumb": "https://i.ytimg.com/vi/4ta3j3JaDkI/mqdefault.jpg",
+      "matchedQuery": "plane spotting live stream",
+      "viewers": 325,
       "stillLive": true
     },
     {
@@ -109,7 +64,25 @@
       "channel": "RankUpAviation ",
       "thumb": "https://i.ytimg.com/vi/jbcC5lA1NUE/mqdefault.jpg",
       "matchedQuery": "plane spotting live stream",
-      "viewers": 100,
+      "viewers": 266,
+      "stillLive": true
+    },
+    {
+      "videoId": "V7_orOtu-oo",
+      "title": "LAS Vegas Airport LIVE 24/7 with views of 26R &amp; 26L",
+      "channel": "Flightradar24",
+      "thumb": "https://i.ytimg.com/vi/V7_orOtu-oo/mqdefault.jpg",
+      "matchedQuery": "plane spotting live stream",
+      "viewers": 262,
+      "stillLive": true
+    },
+    {
+      "videoId": "2IQmpCXbOmM",
+      "title": "Iconic SXM Airport LIVE 24/7 • Sint Maarten Maho Beach",
+      "channel": "Flightradar24",
+      "thumb": "https://i.ytimg.com/vi/2IQmpCXbOmM/mqdefault.jpg",
+      "matchedQuery": "DFW airport plane spotting live",
+      "viewers": 138,
       "stillLive": true
     },
     {
@@ -118,16 +91,7 @@
       "channel": "StreamTime Live",
       "thumb": "https://i.ytimg.com/vi/67BCsiW-1Io/mqdefault.jpg",
       "matchedQuery": "plane spotting live stream",
-      "viewers": 82,
-      "stillLive": true
-    },
-    {
-      "videoId": "7psTwDRA2rc",
-      "title": "🔴 LIVE 24/7 Lisbon Airport Live Cam 28.11.2026 • Plane Spotting • Direto Aeroporto Lisboa Ao Vivo",
-      "channel": "AVIAÇÃO TV",
-      "thumb": "https://i.ytimg.com/vi/7psTwDRA2rc/mqdefault.jpg",
-      "matchedQuery": "airport live cam plane spotting",
-      "viewers": 64,
+      "viewers": 109,
       "stillLive": true
     },
     {
@@ -136,7 +100,7 @@
       "channel": "LAS Vegas Airport LIVE",
       "thumb": "https://i.ytimg.com/vi/iIUCaiiMmNs/mqdefault.jpg",
       "matchedQuery": "DFW airport plane spotting live",
-      "viewers": 44,
+      "viewers": 41,
       "stillLive": true
     },
     {
@@ -154,7 +118,7 @@
       "channel": "PTZtv",
       "thumb": "https://i.ytimg.com/vi/_GUsXnlVJmo/mqdefault.jpg",
       "matchedQuery": "DFW airport plane spotting live",
-      "viewers": 29,
+      "viewers": 30,
       "stillLive": true
     },
     {
@@ -163,7 +127,34 @@
       "channel": "Luftra Aviation",
       "thumb": "https://i.ytimg.com/vi/sTVM6Sc80X0/mqdefault.jpg",
       "matchedQuery": "plane spotting live stream",
-      "viewers": 25,
+      "viewers": 26,
+      "stillLive": true
+    },
+    {
+      "videoId": "fFl0qD108sk",
+      "title": "RNO Airport LIVE 24/7 • Reno",
+      "channel": "Flightradar24",
+      "thumb": "https://i.ytimg.com/vi/fFl0qD108sk/mqdefault.jpg",
+      "matchedQuery": "DFW airport plane spotting live",
+      "viewers": 23,
+      "stillLive": true
+    },
+    {
+      "videoId": "b8XIVpw-ucw",
+      "title": "🔴 LIVE 24/7 KRNO Reno-Tahoe International Airport Plane Spotting - Grand Sierra Resort",
+      "channel": "RNO Flights",
+      "thumb": "https://i.ytimg.com/vi/b8XIVpw-ucw/mqdefault.jpg",
+      "matchedQuery": "airport live cam plane spotting",
+      "viewers": 23,
+      "stillLive": true
+    },
+    {
+      "videoId": "sJl7PsdHxWM",
+      "title": "MKE Airport LIVE 24/7 • Milwaukee, Wisconsin",
+      "channel": "Flightradar24",
+      "thumb": "https://i.ytimg.com/vi/sJl7PsdHxWM/mqdefault.jpg",
+      "matchedQuery": "plane spotting live stream",
+      "viewers": 22,
       "stillLive": true
     },
     {
@@ -176,39 +167,21 @@
       "stillLive": true
     },
     {
-      "videoId": "sJl7PsdHxWM",
-      "title": "MKE Airport LIVE 24/7 • Milwaukee, Wisconsin",
-      "channel": "Flightradar24",
-      "thumb": "https://i.ytimg.com/vi/sJl7PsdHxWM/mqdefault.jpg",
-      "matchedQuery": "plane spotting live stream",
-      "viewers": 16,
-      "stillLive": true
-    },
-    {
-      "videoId": "fFl0qD108sk",
-      "title": "RNO Airport LIVE 24/7 • Reno",
-      "channel": "Flightradar24",
-      "thumb": "https://i.ytimg.com/vi/fFl0qD108sk/mqdefault.jpg",
-      "matchedQuery": "DFW airport plane spotting live",
-      "viewers": 15,
-      "stillLive": true
-    },
-    {
-      "videoId": "b8XIVpw-ucw",
-      "title": "🔴 LIVE 24/7 KRNO Reno-Tahoe International Airport Plane Spotting - Grand Sierra Resort",
-      "channel": "RNO Flights",
-      "thumb": "https://i.ytimg.com/vi/b8XIVpw-ucw/mqdefault.jpg",
-      "matchedQuery": "airport live cam plane spotting",
-      "viewers": 12,
-      "stillLive": true
-    },
-    {
       "videoId": "F5hPeFy1Ks4",
       "title": "🔴Milwaukee Mitchell International Airport LIVE 24/7 • Milwaukee, Wisconsin",
       "channel": "Milwaukee Aviation Live",
       "thumb": "https://i.ytimg.com/vi/F5hPeFy1Ks4/mqdefault.jpg",
       "matchedQuery": "airport live cam plane spotting",
-      "viewers": 12,
+      "viewers": 13,
+      "stillLive": true
+    },
+    {
+      "videoId": "11INCtK6uiA",
+      "title": "✈️ RE-Live New York Planespotting with Highlights  (JFK) Airport!  #planespotting #twahotel",
+      "channel": "Airplane Live",
+      "thumb": "https://i.ytimg.com/vi/11INCtK6uiA/mqdefault.jpg",
+      "matchedQuery": "DFW airport plane spotting live",
+      "viewers": 9,
       "stillLive": true
     },
     {
@@ -217,16 +190,7 @@
       "channel": "Madeira-Web",
       "thumb": "https://i.ytimg.com/vi/1_1svopiuqg/mqdefault.jpg",
       "matchedQuery": "airport live cam plane spotting",
-      "viewers": 11,
-      "stillLive": true
-    },
-    {
-      "videoId": "1CRXoZI-Wdo",
-      "title": "✈️ RE-LIVE Planespotting Munich Airport MUC | Heavy Landings &amp; Takeoffs | A380, A350, B777 Close-Ups",
-      "channel": "Airplane Live",
-      "thumb": "https://i.ytimg.com/vi/1CRXoZI-Wdo/mqdefault.jpg",
-      "matchedQuery": "SFO airport plane spotting live",
-      "viewers": 9,
+      "viewers": 8,
       "stillLive": true
     },
     {
@@ -244,7 +208,7 @@
       "channel": "Information Zulu",
       "thumb": "https://i.ytimg.com/vi/W9r48YZQUUQ/mqdefault.jpg",
       "matchedQuery": "LAX airport plane spotting live",
-      "viewers": 6,
+      "viewers": 7,
       "stillLive": true
     },
     {
@@ -257,12 +221,21 @@
       "stillLive": true
     },
     {
+      "videoId": "1CRXoZI-Wdo",
+      "title": "✈️ RE-LIVE Planespotting Munich Airport MUC | Heavy Landings &amp; Takeoffs | A380, A350, B777 Close-Ups",
+      "channel": "Airplane Live",
+      "thumb": "https://i.ytimg.com/vi/1CRXoZI-Wdo/mqdefault.jpg",
+      "matchedQuery": "SFO airport plane spotting live",
+      "viewers": 4,
+      "stillLive": true
+    },
+    {
       "videoId": "mL--pvhFbyU",
       "title": "【Live】Tokyo International Airport ,Haneda Plane Spotting (NipponTV News24)  IATA: HND, ICAO: RJTT",
       "channel": "Nippon Television News Japan",
       "thumb": "https://i.ytimg.com/vi/mL--pvhFbyU/mqdefault.jpg",
       "matchedQuery": "airport live cam plane spotting",
-      "viewers": 3,
+      "viewers": 4,
       "stillLive": true
     },
     {
@@ -271,16 +244,7 @@
       "channel": "LJK Aviation - BNE",
       "thumb": "https://i.ytimg.com/vi/7dlz_g6j4Nk/mqdefault.jpg",
       "matchedQuery": "airport live cam plane spotting",
-      "viewers": 2,
-      "stillLive": true
-    },
-    {
-      "videoId": "11INCtK6uiA",
-      "title": "✈️ RE-Live New York Planespotting with Highlights  (JFK) Airport!  #planespotting #twahotel",
-      "channel": "Airplane Live",
-      "thumb": "https://i.ytimg.com/vi/11INCtK6uiA/mqdefault.jpg",
-      "matchedQuery": "DFW airport plane spotting live",
-      "viewers": 2,
+      "viewers": 1,
       "stillLive": true
     },
     {
